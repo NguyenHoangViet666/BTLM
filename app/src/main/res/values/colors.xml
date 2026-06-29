@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#1A1C1E</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Colors for Theme Compatibility -->
+    <color name="primary">#0F2027</color>
+    <color name="primary_variant">#203A43</color>
+    <color name="secondary">#575E71</color>
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#B00020</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#000000</color>
+    <color name="on_background">#1A1C1E</color>
+    <color name="on_surface">#1A1C1E</color>
+
+    <!-- App Specific Colors -->
+    <color name="beto_primary">#0F2027</color>
+    <color name="beto_accent">#D4AF37</color>
+    <color name="tag_bg_series">#E3F2FD</color>
+    <color name="tag_text_series">#1565C0</color>
+    <color name="tag_bg_status">#F5F5F5</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_main">#212121</color>
+
+    <!-- Gradients -->
+    <color name="grad_start">#0F2027</color>
+    <color name="grad_end">#2C5364</color>
+</resources>

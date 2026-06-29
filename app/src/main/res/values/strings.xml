@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">BetoBook</string>
+    <string name="login_title">Chào mừng trở lại!</string>
+    <string name="register_title">Tham gia BetoBook</string>
+    <string name="hint_username">Tên đăng nhập</string>
+    <string name="hint_email">Địa chỉ Email</string>
+    <string name="hint_password">Mật khẩu</string>
+    <string name="btn_login">Đăng nhập</string>
+    <string name="btn_register">Đăng ký</string>
+    <string name="switch_to_register">Chưa có tài khoản? Đăng ký ngay</string>
+    <string name="switch_to_login">Đã có tài khoản? Đăng nhập</string>
+    <string name="msg_login_clicked">Đang đăng nhập...</string>
+    <string name="msg_register_clicked">Đang tạo tài khoản...</string>
+</resources>

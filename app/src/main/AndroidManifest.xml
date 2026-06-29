@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logo_betobook"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo_betobook"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BTLv1">
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false"
+            android:label="Trang cá nhân"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".AdminActivity"
+            android:exported="false"
+            android:label="Quản trị"
+            android:parentActivityName=".AdminNovelListActivity" />
+
+        <activity
+            android:name=".AdminNovelListActivity"
+            android:exported="false"
+            android:label="Danh sách truyện"
+            android:parentActivityName=".AdminDashboardActivity" />
+
+        <activity
+            android:name=".AdminAddChapterActivity"
+            android:exported="false"
+            android:label="Thêm chương"
+            android:parentActivityName=".AdminNovelListActivity" />
+
+        <activity
+            android:name=".NovelDetailActivity"
+            android:exported="false"
+            android:label="Chi tiết truyện"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".ChapterDetailActivity"
+            android:exported="false"
+            android:label="Đọc truyện"
+            android:parentActivityName=".NovelDetailActivity" />
+
+        <activity
+            android:name=".FavoritesActivity"
+            android:exported="false"
+            android:label="Truyện yêu thích"
+            android:parentActivityName=".ProfileActivity" />
+
+        <activity
+            android:name=".EditProfileActivity"
+            android:exported="false"
+            android:label="Chỉnh sửa hồ sơ"
+            android:parentActivityName=".ProfileActivity" />
+
+        <activity
+            android:name=".AdminDashboardActivity"
+            android:exported="false"
+            android:label="Trung tâm quản trị"
+            android:parentActivityName=".ProfileActivity" />
+
+        <activity
+            android:name=".AdminUserManagementActivity"
+            android:exported="false"
+            android:label="Quản lý người dùng"
+            android:parentActivityName=".AdminDashboardActivity" />
+
+    </application>
+
+</manifest>
